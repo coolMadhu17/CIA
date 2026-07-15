@@ -1,0 +1,27 @@
+Level,Internal Part Code,MPN,Manufacturer,Component Description,Category,Qty Per Assembly,Unit Price (USD),Extended Cost (USD),Lead Time (Weeks),Lifecycle Status,Alternate MPN,Commodity,Country Of Origin
+0,ECU-1500,FG-ECU-1500,OEM,Automotive ECU Assembly,Finished Good,1,450,450,,Active,,Assembly,Global
+1,PT-0001,IND-10001,NXP,Automotive Inductor Component 1,Passive,230,9.63,2214.9,24,Active,ALT-10001,Inductor,China
+1,PT-0002,SEN-10002,Infineon,Automotive Sensor Component 2,Semiconductor,17,13.056,221.95,24,Active,ALT-10002,Sensor,Taiwan
+1,PT-0003,SEN-10003,Bourns,Automotive Sensor Component 3,Semiconductor,31,11.951,370.48,29,Active,ALT-10003,Sensor,Malaysia
+1,PT-0004,MOS-10004,Vishay,Automotive MOSFET Component 4,Mechanical,2,6.635,13.27,18,Active,ALT-10004,MOSFET,USA
+1,PT-0005,SEN-10005,NXP,Automotive Sensor Component 5,Mechanical,25,9.044,226.1,29,Active,ALT-10005,Sensor,USA
+1,PT-0006,IND-10006,Yageo,Automotive Inductor Component 6,Mechanical,28,7.915,221.62,15,Active,ALT-10006,Inductor,Germany
+1,PT-0007,SEN-10007,Murata,Automotive Sensor Component 7,Semiconductor,38,3.831,145.58,19,Active,ALT-10007,Sensor,USA
+1,PT-0008,MOS-10008,TE Connectivity,Automotive MOSFET Component 8,Semiconductor,23,10.64,244.72,28,Active,ALT-10008,MOSFET,China
+1,PT-0009,MOS-10009,TE Connectivity,Automotive MOSFET Component 9,Electromechanical,37,1.918,70.97,6,Active,ALT-10009,MOSFET,Germany
+1,PT-0010,MOS-10010,Bourns,Automotive MOSFET Component 10,Electromechanical,30,12.303,369.09,17,Active,ALT-10010,MOSFET,Taiwan
+2,PT-0011,MEM-10011,NXP,Automotive Memory Component 11,Semiconductor,9,8.14,73.26,7,NRND,ALT-10011,Memory,China
+2,PT-0012,IND-10012,Murata,Automotive Inductor Component 12,Electromechanical,17,10.072,171.22,15,Active,ALT-10012,Inductor,USA
+2,PT-0013,CAP-10013,Yageo,Automotive Capacitor Component 13,Semiconductor,26,10.402,270.45,20,Active,ALT-10013,Capacitor,USA
+2,PT-0014,SEN-10014,NXP,Automotive Sensor Component 14,Semiconductor,16,3.275,52.4,25,Active,ALT-10014,Sensor,USA
+2,PT-0015,IND-10015,Infineon,Automotive Inductor Component 15,Semiconductor,25,0.349,8.72,19,Active,ALT-10015,Inductor,Germany
+2,PT-0016,RES-10016,TI,Automotive Resistor Component 16,Electromechanical,5,2.042,10.21,21,Active,ALT-10016,Resistor,Taiwan
+2,PT-0017,IND-10017,Murata,Automotive Inductor Component 17,Mechanical,32,11.447,366.3,29,Active,ALT-10017,Inductor,Malaysia
+2,PT-0018,SEN-10018,STMicroelectronics,Automotive Sensor Component 18,Mechanical,12,5.693,68.32,7,NRND,ALT-10018,Sensor,Malaysia
+2,PT-0019,MCU-10019,Infineon,Automotive MCU Component 19,Electromechanical,30,8.691,260.73,9,NRND,ALT-10019,MCU,China
+2,PT-0020,SEN-10020,Vishay,Automotive Sensor Component 20,Mechanical,37,1.581,58.5,13,NRND,ALT-10020,Sensor,China
+2,PT-0021,CAP-10021,Infineon,Automotive Capacitor Component 21,Electromechanical,44,6.097,268.27,28,Active,ALT-10021,Capacitor,Japan
+2,PT-0022,MOS-10022,Infineon,Automotive MOSFET Component 22,Semiconductor,34,2.817,95.78,10,Active,ALT-10022,MOSFET,Taiwan
+2,PT-0023,CON-10023,NXP,Automotive Connector Component 23,Semiconductor,18,9.617,173.11,12,Active,ALT-10023,Connector,Malaysia
+2,PT-0024,CAP-10024,TE Connectivity,Automotive Capacitor Component 24,Semiconductor,45,9.672,435.24,30,NRND,ALT-10024,Capacitor,Taiwan
+2,PT-0025,MEM-10025,Yageo,Automotive Memory Component 25,Electromechanical,39,1.225,47.78,4,Active,ALT-10025,Memory,Germany
